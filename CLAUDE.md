@@ -11,5 +11,6 @@
 - Be proactive with git operations
 - Complete the full cycle: make changes → commit → push
 - Assume the user wants changes deployed unless explicitly told otherwise
+
 ## Agent guidance
 - Also read and follow `AGENTS.md` (implementation standards and the Railspike workflow).
